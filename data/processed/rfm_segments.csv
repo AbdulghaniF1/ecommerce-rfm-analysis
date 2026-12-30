@@ -1,0 +1,148 @@
+customer_id,segment,city,frequency,monetary,last_order_date,recency_days,r_score,f_score,m_score,rfm_score,rfm_segment
+CUST-0001,Consumer,Riyadh,3,4070.0,2025-10-02,425,4,2,4,10,Potential Loyalists
+CUST-0002,Consumer,Jeddah,4,4030.0,2025-06-30,519,3,3,3,9,Hibernating
+CUST-0003,Corporate,Khobar,3,4030.0,2025-04-26,584,2,2,3,7,Hibernating
+CUST-0004,Consumer,Riyadh,3,1815.0,2025-04-17,593,2,2,2,6,Hibernating
+CUST-0005,Consumer,Jeddah,1,720.0,2025-04-29,581,2,1,1,4,Hibernating
+CUST-0006,Consumer,Khobar,1,45.0,2024-10-31,761,1,1,1,3,Hibernating
+CUST-0007,Corporate,Khobar,1,680.0,2025-02-14,655,1,1,1,3,Hibernating
+CUST-0008,Consumer,Khobar,4,5305.0,2025-08-07,481,4,4,4,12,Champions
+CUST-0009,Corporate,Riyadh,2,2115.0,2024-08-16,837,1,1,2,4,Hibernating
+CUST-0010,Corporate,Madinah,2,815.0,2025-08-15,473,4,1,1,6,Potential Loyalists
+CUST-0011,Consumer,Madinah,4,3005.0,2025-05-23,557,2,4,2,8,At Risk
+CUST-0012,Consumer,Riyadh,3,4150.0,2025-10-31,396,5,2,4,11,Potential Loyalists
+CUST-0013,Corporate,Khobar,3,5500.0,2025-08-02,486,3,2,4,9,Hibernating
+CUST-0014,Corporate,Dammam,6,5730.0,2026-02-01,303,5,5,5,15,Champions
+CUST-0015,Consumer,Dammam,3,3080.0,2025-04-11,599,2,2,3,7,Hibernating
+CUST-0017,Consumer,Riyadh,2,690.0,2024-07-02,882,1,1,1,3,Hibernating
+CUST-0018,Corporate,Madinah,8,8935.0,2025-06-13,536,3,5,5,13,Loyal Customers
+CUST-0019,Corporate,Riyadh,1,170.0,2025-03-28,613,2,1,1,4,Hibernating
+CUST-0020,Consumer,Madinah,2,570.0,2025-04-01,609,2,1,1,4,Hibernating
+CUST-0021,Consumer,Jeddah,5,3940.0,2026-02-13,291,5,4,3,12,Loyal Customers
+CUST-0022,Consumer,Riyadh,6,8370.0,2026-02-03,301,5,5,5,15,Champions
+CUST-0023,Consumer,Khobar,4,5795.0,2025-06-30,519,3,4,5,12,Loyal Customers
+CUST-0024,Consumer,Dammam,1,840.0,2025-04-23,587,2,1,1,4,Hibernating
+CUST-0025,VIP,Khobar,3,4470.0,2024-12-03,728,1,2,4,7,Hibernating
+CUST-0026,Corporate,Riyadh,4,3585.0,2025-08-26,462,4,4,3,11,Loyal Customers
+CUST-0027,Corporate,Madinah,2,3340.0,2025-10-07,420,4,1,3,8,Potential Loyalists
+CUST-0028,Consumer,Jeddah,5,4920.0,2025-09-29,428,4,4,4,12,Champions
+CUST-0029,Corporate,Madinah,1,130.0,2024-11-18,743,1,1,1,3,Hibernating
+CUST-0030,Corporate,Dammam,5,6365.0,2025-08-24,464,4,4,5,13,Champions
+CUST-0031,Consumer,Madinah,6,4135.0,2025-06-27,522,3,5,4,12,Loyal Customers
+CUST-0032,Consumer,Khobar,1,990.0,2025-02-16,653,1,1,1,3,Hibernating
+CUST-0033,Consumer,Khobar,3,2140.0,2025-06-24,525,3,2,2,7,Hibernating
+CUST-0034,Corporate,Dammam,4,3360.0,2025-10-09,418,4,4,3,11,Loyal Customers
+CUST-0035,Consumer,Jeddah,3,1170.0,2025-10-22,405,5,3,1,9,Potential Loyalists
+CUST-0036,Consumer,Riyadh,2,1125.0,2025-03-01,640,2,1,1,4,Hibernating
+CUST-0037,Consumer,Jeddah,3,3490.0,2026-03-29,247,5,3,3,11,Potential Loyalists
+CUST-0038,Consumer,Riyadh,2,2020.0,2024-11-25,736,1,1,2,4,Hibernating
+CUST-0039,Consumer,Dammam,3,2015.0,2026-01-06,329,5,3,2,10,Potential Loyalists
+CUST-0040,Consumer,Khobar,4,2715.0,2024-10-07,785,1,4,2,7,At Risk
+CUST-0041,Corporate,Riyadh,4,3225.0,2025-07-11,508,3,4,3,10,Loyal Customers
+CUST-0042,Corporate,Madinah,3,1710.0,2025-04-20,590,2,3,2,7,At Risk
+CUST-0043,Consumer,Madinah,4,3295.0,2025-12-21,345,5,4,3,12,Loyal Customers
+CUST-0044,Consumer,Riyadh,3,3980.0,2025-08-12,476,4,3,3,10,Potential Loyalists
+CUST-0045,VIP,Jeddah,3,3110.0,2025-07-21,498,3,3,3,9,Hibernating
+CUST-0046,VIP,Madinah,2,1640.0,2025-06-01,548,3,1,2,6,Hibernating
+CUST-0047,Consumer,Jeddah,2,1715.0,2025-05-19,561,2,1,2,5,Hibernating
+CUST-0048,Consumer,Jeddah,3,5530.0,2026-02-10,294,5,3,5,13,Potential Loyalists
+CUST-0049,VIP,Khobar,5,8115.0,2025-01-26,674,1,4,5,10,Loyal Customers
+CUST-0050,Consumer,Dammam,3,4400.0,2025-03-03,638,2,3,4,9,At Risk
+CUST-0051,Consumer,Madinah,5,3700.0,2025-09-12,445,4,4,3,11,Loyal Customers
+CUST-0052,Consumer,Jeddah,7,7440.0,2025-12-04,362,5,5,5,15,Champions
+CUST-0053,VIP,Riyadh,1,170.0,2025-09-08,449,4,1,1,6,Potential Loyalists
+CUST-0054,Corporate,Khobar,5,5855.0,2025-03-30,611,2,4,5,11,Loyal Customers
+CUST-0055,Consumer,Dammam,2,3240.0,2025-09-13,444,4,1,3,8,Potential Loyalists
+CUST-0056,Consumer,Khobar,5,3875.0,2026-01-08,327,5,4,3,12,Loyal Customers
+CUST-0057,Consumer,Jeddah,7,6060.0,2025-10-28,399,5,5,5,15,Champions
+CUST-0058,Corporate,Jeddah,3,4615.0,2026-02-02,302,5,3,4,12,Potential Loyalists
+CUST-0059,Consumer,Madinah,4,5840.0,2025-10-03,424,4,4,5,13,Champions
+CUST-0060,Corporate,Dammam,6,4040.0,2025-01-11,689,1,5,4,10,Loyal Customers
+CUST-0061,Consumer,Riyadh,4,2995.0,2025-05-27,553,2,4,2,8,At Risk
+CUST-0062,Consumer,Khobar,5,5790.0,2025-05-08,572,2,4,5,11,Loyal Customers
+CUST-0063,Consumer,Riyadh,6,7975.0,2025-02-25,644,1,5,5,11,Loyal Customers
+CUST-0064,Corporate,Riyadh,3,3255.0,2025-03-30,611,2,3,3,8,At Risk
+CUST-0065,Consumer,Riyadh,1,2160.0,2024-07-31,853,1,1,2,4,Hibernating
+CUST-0066,Consumer,Jeddah,2,1625.0,2025-06-22,527,3,2,2,7,Hibernating
+CUST-0067,Corporate,Jeddah,2,3055.0,2025-12-13,353,5,2,2,9,Potential Loyalists
+CUST-0068,Consumer,Khobar,7,10750.0,2026-03-02,274,5,5,5,15,Champions
+CUST-0069,Consumer,Dammam,4,5845.0,2025-10-30,397,5,4,5,14,Champions
+CUST-0070,Consumer,Riyadh,2,3880.0,2026-02-04,300,5,2,3,10,Potential Loyalists
+CUST-0071,Consumer,Dammam,3,4160.0,2025-07-13,506,3,3,4,10,Hibernating
+CUST-0073,Corporate,Riyadh,5,6935.0,2025-05-31,549,2,5,5,12,Loyal Customers
+CUST-0074,Consumer,Madinah,1,1545.0,2024-04-03,972,1,1,1,3,Hibernating
+CUST-0075,Consumer,Jeddah,4,2415.0,2026-01-01,334,5,4,2,11,Hibernating
+CUST-0076,Consumer,Dammam,7,6535.0,2025-08-08,480,4,5,5,14,Champions
+CUST-0077,Consumer,Jeddah,2,1480.0,2024-12-08,723,1,2,1,4,Hibernating
+CUST-0078,Consumer,Khobar,4,3755.0,2025-05-21,559,2,4,3,9,Loyal Customers
+CUST-0079,Consumer,Khobar,2,1170.0,2024-07-14,870,1,2,1,4,Hibernating
+CUST-0080,VIP,Jeddah,6,4950.0,2025-08-03,485,4,5,4,13,Champions
+CUST-0081,Consumer,Dammam,2,400.0,2025-08-27,461,4,2,1,7,Potential Loyalists
+CUST-0082,Corporate,Riyadh,5,3815.0,2025-07-15,504,3,5,3,11,Loyal Customers
+CUST-0083,Consumer,Dammam,2,1765.0,2025-07-14,505,3,2,2,7,Hibernating
+CUST-0084,VIP,Dammam,3,7605.0,2025-08-12,476,4,3,5,12,Potential Loyalists
+CUST-0085,Consumer,Khobar,9,12755.0,2026-02-23,281,5,5,5,15,Champions
+CUST-0086,Corporate,Jeddah,3,3705.0,2025-05-24,556,2,3,3,8,At Risk
+CUST-0087,Consumer,Riyadh,5,6730.0,2026-02-28,276,5,5,5,15,Champions
+CUST-0088,Corporate,Riyadh,2,1545.0,2025-10-01,426,4,2,2,8,Potential Loyalists
+CUST-0089,Consumer,Khobar,6,8745.0,2026-01-14,321,5,5,5,15,Champions
+CUST-0090,Consumer,Khobar,2,4770.0,2025-06-06,543,3,2,4,9,Hibernating
+CUST-0091,Consumer,Khobar,2,1885.0,2025-01-23,677,1,2,2,5,Hibernating
+CUST-0092,Corporate,Riyadh,1,1045.0,2025-07-04,515,3,1,1,5,Hibernating
+CUST-0093,Consumer,Jeddah,2,1240.0,2025-07-15,504,3,2,1,6,Hibernating
+CUST-0094,Consumer,Khobar,3,4125.0,2025-07-03,516,3,3,4,10,Hibernating
+CUST-0095,Consumer,Riyadh,1,1060.0,2026-02-10,294,5,1,1,7,Potential Loyalists
+CUST-0096,Consumer,Khobar,2,2880.0,2025-07-31,488,3,2,2,7,Hibernating
+CUST-0097,Consumer,Madinah,3,3800.0,2025-06-23,526,3,3,3,9,Hibernating
+CUST-0098,Corporate,Madinah,1,2700.0,2025-01-02,698,1,1,2,4,Hibernating
+CUST-0099,Consumer,Jeddah,2,885.0,2026-04-10,235,5,2,1,8,Potential Loyalists
+CUST-0100,Consumer,Dammam,2,3515.0,2025-04-19,591,2,2,3,7,Hibernating
+CUST-0101,VIP,Riyadh,1,210.0,2024-10-07,785,1,1,1,3,Hibernating
+CUST-0102,Consumer,Khobar,5,5430.0,2025-07-02,517,3,5,4,12,Loyal Customers
+CUST-0103,Consumer,Jeddah,3,4150.0,2026-01-25,310,5,3,4,12,Potential Loyalists
+CUST-0104,Consumer,Madinah,4,4115.0,2025-01-25,675,1,4,4,9,Loyal Customers
+CUST-0105,Corporate,Madinah,3,4900.0,2025-01-31,669,1,3,4,8,At Risk
+CUST-0106,Consumer,Khobar,3,2240.0,2025-06-14,535,3,3,2,8,Hibernating
+CUST-0107,Consumer,Khobar,5,4425.0,2024-10-10,782,1,5,4,10,Loyal Customers
+CUST-0108,Corporate,Khobar,3,3060.0,2025-04-26,584,2,3,2,7,At Risk
+CUST-0109,VIP,Riyadh,4,6235.0,2025-04-18,592,2,4,5,11,Loyal Customers
+CUST-0110,Consumer,Riyadh,3,4100.0,2025-09-14,443,4,3,4,11,Potential Loyalists
+CUST-0111,Consumer,Madinah,2,435.0,2025-07-31,488,3,2,1,6,Hibernating
+CUST-0112,Consumer,Madinah,2,3710.0,2025-06-21,528,3,2,3,8,Hibernating
+CUST-0113,Corporate,Madinah,5,5625.0,2025-04-28,582,2,5,5,12,Loyal Customers
+CUST-0114,Consumer,Riyadh,5,4235.0,2025-06-01,548,3,5,4,12,Loyal Customers
+CUST-0115,Consumer,Madinah,1,465.0,2024-09-29,793,1,1,1,3,Hibernating
+CUST-0116,Consumer,Jeddah,3,4710.0,2025-08-01,487,3,3,4,10,Hibernating
+CUST-0117,VIP,Jeddah,3,5890.0,2025-08-22,466,4,3,5,12,Potential Loyalists
+CUST-0118,Consumer,Dammam,8,10255.0,2026-01-29,306,5,5,5,15,Champions
+CUST-0119,Consumer,Riyadh,5,5410.0,2026-04-02,243,5,5,4,14,Champions
+CUST-0120,VIP,Khobar,3,3760.0,2025-04-07,603,2,3,3,8,At Risk
+CUST-0121,Corporate,Khobar,7,10835.0,2025-12-20,346,5,5,5,15,Champions
+CUST-0122,Consumer,Jeddah,2,3425.0,2025-01-23,677,1,2,3,6,Hibernating
+CUST-0123,Consumer,Riyadh,6,5725.0,2025-10-27,400,5,5,5,15,Champions
+CUST-0124,Consumer,Jeddah,1,360.0,2025-11-10,386,5,1,1,7,Potential Loyalists
+CUST-0125,Consumer,Khobar,2,2615.0,2025-06-25,524,3,2,2,7,Hibernating
+CUST-0126,VIP,Jeddah,5,5545.0,2025-07-19,500,3,5,5,13,Loyal Customers
+CUST-0127,Corporate,Jeddah,4,3815.0,2025-08-30,458,4,4,3,11,Loyal Customers
+CUST-0128,Consumer,Madinah,4,2020.0,2025-10-05,422,4,4,2,10,Hibernating
+CUST-0129,Corporate,Jeddah,3,1990.0,2025-06-17,532,3,3,2,8,Hibernating
+CUST-0130,Consumer,Riyadh,6,8230.0,2025-06-30,519,3,5,5,13,Loyal Customers
+CUST-0131,Corporate,Dammam,4,3705.0,2024-12-29,702,1,4,3,8,Loyal Customers
+CUST-0132,Consumer,Dammam,2,2760.0,2024-12-13,718,1,2,2,5,Hibernating
+CUST-0133,Consumer,Jeddah,5,4235.0,2025-08-28,460,4,5,4,13,Champions
+CUST-0134,Consumer,Jeddah,3,2210.0,2025-09-19,438,4,3,2,9,Potential Loyalists
+CUST-0135,Consumer,Riyadh,1,680.0,2025-03-24,617,2,1,1,4,Hibernating
+CUST-0136,Consumer,Khobar,2,5210.0,2025-05-06,574,2,2,4,8,Hibernating
+CUST-0137,Corporate,Khobar,1,870.0,2024-11-09,752,1,1,1,3,Hibernating
+CUST-0138,VIP,Riyadh,6,7105.0,2025-09-12,445,4,5,5,14,Champions
+CUST-0139,Consumer,Madinah,5,5330.0,2025-01-10,690,1,5,4,10,Loyal Customers
+CUST-0140,Consumer,Dammam,4,3650.0,2025-08-09,479,4,4,3,11,Loyal Customers
+CUST-0141,Corporate,Madinah,3,2685.0,2025-07-07,512,3,3,2,8,Hibernating
+CUST-0142,Consumer,Khobar,1,1220.0,2025-01-02,698,1,1,1,3,Hibernating
+CUST-0143,Consumer,Khobar,4,4490.0,2025-08-06,482,4,4,4,12,Champions
+CUST-0144,Consumer,Dammam,6,3475.0,2025-05-14,566,2,5,3,10,Loyal Customers
+CUST-0145,Consumer,Khobar,4,4625.0,2025-11-22,374,5,4,4,13,Champions
+CUST-0146,Corporate,Jeddah,3,1160.0,2025-10-20,407,4,3,1,8,Potential Loyalists
+CUST-0148,Consumer,Riyadh,2,3005.0,2025-04-20,590,2,2,2,6,Hibernating
+CUST-0149,Consumer,Dammam,3,5320.0,2025-10-13,414,4,3,4,11,Potential Loyalists
+CUST-0150,Consumer,Madinah,1,660.0,2024-11-03,758,1,1,1,3,Hibernating

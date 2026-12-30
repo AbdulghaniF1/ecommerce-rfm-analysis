@@ -1,0 +1,26 @@
+product_id,category,sub_category,unit_price
+PROD-001,Electronics,Headphones,180.0
+PROD-002,Electronics,Smartwatch,420.0
+PROD-003,Electronics,Bluetooth Speaker,150.0
+PROD-004,Electronics,Wireless Mouse,75.0
+PROD-005,Electronics,Keyboard,160.0
+PROD-006,Fashion,Sneakers,290.0
+PROD-007,Fashion,Jacket,340.0
+PROD-008,Fashion,Watch,520.0
+PROD-009,Fashion,Backpack,190.0
+PROD-010,Fashion,Sunglasses,210.0
+PROD-011,Home & Kitchen,Coffee Maker,380.0
+PROD-012,Home & Kitchen,Blender,220.0
+PROD-013,Home & Kitchen,Air Fryer,450.0
+PROD-014,Home & Kitchen,Cookware Set,610.0
+PROD-015,Home & Kitchen,Desk Lamp,110.0
+PROD-016,Books,Data Science 101,95.0
+PROD-017,Books,SQL Mastery,85.0
+PROD-018,Books,Python Cookbook,120.0
+PROD-019,Books,Business Strategy,70.0
+PROD-020,Books,Productivity Guide,65.0
+PROD-021,Sports,Yoga Mat,90.0
+PROD-022,Sports,Dumbbells Set,260.0
+PROD-023,Sports,Running Belt,55.0
+PROD-024,Sports,Water Bottle,45.0
+PROD-025,Sports,Fitness Tracker,310.0
